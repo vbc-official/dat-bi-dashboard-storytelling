@@ -1,0 +1,17 @@
+{
+  "name": "dat-bi-dashboard-storytelling",
+  "displayName": "Designing Executive BI Dashboards That Drive Decisions (Thiết kế BI Dashboard điều hành hỗ trợ ra quyết định nhanh)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dat-bi-dashboard-storytelling",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Designing Executive BI Dashboards That Drive Decisions | Thiết kế BI Dashboard điều hành hỗ trợ ra quyết định nhanh - Kiến trúc bảng điều khiển BI cho lãnh đạo và vận hành với phân cấp",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply dat-bi-dashboard-storytelling (Thiết kế BI Dashboard điều hành hỗ trợ ra quyết định nhanh) to my current task",
+    "Validate inputs and checklist for dat-bi-dashboard-storytelling"
+  ]
+}
